@@ -78,34 +78,31 @@
 
 ### 💻 Languages and Tools
 
-<div align="center">
-
-<p>
-  <img src="https://icon.vimalverma.in/img?tool=js&amp;acol=gold" width="48" alt="JavaScript" title="JavaScript" />
-  <img src="https://icon.vimalverma.in/img?tool=typescript&amp;acol=gold" width="48" alt="TypeScript" title="TypeScript" />
-  <img src="https://icon.vimalverma.in/img?tool=python&amp;acol=gold" width="48" alt="Python" title="Python" />
-  <img src="https://icon.vimalverma.in/img?tool=react&amp;acol=gold" width="48" alt="React" title="React" />
-  <img src="https://icon.vimalverma.in/img?tool=next-js&amp;acol=gold" width="48" alt="Next.js" title="Next.js" />
-  <img src="https://icon.vimalverma.in/img?tool=node&amp;acol=gold" width="48" alt="Node.js" title="Node.js" />
-</p>
-
-<p>
-  <img src="https://icon.vimalverma.in/img?tool=mongodb&amp;acol=gold" width="48" alt="MongoDB" title="MongoDB" />
-  <img src="https://icon.vimalverma.in/img?tool=git&amp;acol=gold" width="48" alt="Git" title="Git" />
-  <img src="https://icon.vimalverma.in/img?tool=github&amp;acol=gold" width="48" alt="GitHub" title="GitHub" />
-  <img src="https://icon.vimalverma.in/img?tool=docker&amp;acol=gold" width="48" alt="Docker" title="Docker" />
-  <img src="https://icon.vimalverma.in/img?tool=amazon-web-services&amp;acol=gold" width="48" alt="AWS" title="AWS" />
-</p>
-
-</div>
-
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, C++, JavaScript, TypeScript, SQL |
-| Web | React, Next.js, Node.js, Express, FastAPI, Tailwind CSS, Django |
-| AI and automation | LangChain, RAG, AI agents, LLM APIs, MCP, n8n, FastEmbed |
-| Databases | PostgreSQL, MySQL, SQLite, pgvector, MongoDB |
-| Cloud and developer tools | AWS RDS, Docker, CI/CD, SonarQube, Tree-sitter, Supabase, Git, GitHub |
+<table>
+  <thead><tr><th scope="col" align="left">Category</th><th scope="col" align="left">Skills</th></tr></thead>
+  <tbody>
+    <tr>
+      <th scope="row" align="left">⌨️ Languages</th>
+      <td><img src="https://icon.vimalverma.in/img?tool=python&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>Python</code> &nbsp;·&nbsp;   <img src="https://skillicons.dev/icons?i=cpp&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>C++</code> &nbsp;·&nbsp;   <img src="https://icon.vimalverma.in/img?tool=js&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>JavaScript</code> &nbsp;·&nbsp;   <img src="https://icon.vimalverma.in/img?tool=typescript&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>TypeScript</code> &nbsp;·&nbsp;   <code>SQL</code></td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">🧩 Frameworks, libraries, and runtimes</th>
+      <td><img src="https://icon.vimalverma.in/img?tool=react&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>React</code> &nbsp;·&nbsp;   <img src="https://icon.vimalverma.in/img?tool=next-js&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>Next.js</code> &nbsp;·&nbsp;   <img src="https://icon.vimalverma.in/img?tool=node&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>Node.js</code> &nbsp;·&nbsp;   <img src="https://skillicons.dev/icons?i=express&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>Express</code> &nbsp;·&nbsp;   <img src="https://skillicons.dev/icons?i=fastapi&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>FastAPI</code> &nbsp;·&nbsp;   <img src="https://skillicons.dev/icons?i=tailwind&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>Tailwind CSS</code> &nbsp;·&nbsp;   <img src="https://skillicons.dev/icons?i=django&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>Django</code></td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">🗃️ Databases</th>
+      <td><img src="https://skillicons.dev/icons?i=postgres&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>PostgreSQL</code> &nbsp;·&nbsp;   <img src="https://skillicons.dev/icons?i=mysql&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>MySQL</code> &nbsp;·&nbsp;   <img src="https://skillicons.dev/icons?i=sqlite&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>SQLite</code> &nbsp;·&nbsp;   <img src="https://icon.vimalverma.in/img?tool=mongodb&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>MongoDB</code> &nbsp;·&nbsp;   <code>pgvector</code></td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">🤖 AI and automation</th>
+      <td><img src="https://cdn.simpleicons.org/langchain/3675BB" width="20" height="20" align="absmiddle" alt="" /> <code>LangChain</code> &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/modelcontextprotocol/3675BB" width="20" height="20" align="absmiddle" alt="" /> <code>MCP</code> &nbsp;·&nbsp; <img src="https://cdn.simpleicons.org/n8n/3675BB" width="20" height="20" align="absmiddle" alt="" /> <code>n8n</code> &nbsp;·&nbsp; ⚡ <code>FastEmbed</code> &nbsp;·&nbsp; 🔎 <code>RAG</code> &nbsp;·&nbsp; 🤖 <code>AI agents</code> &nbsp;·&nbsp; 🔌 <code>LLM APIs</code></td>
+    </tr>
+    <tr>
+      <th scope="row" align="left">🛠️ Cloud and developer tools</th>
+      <td><img src="https://icon.vimalverma.in/img?tool=amazon-web-services&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>AWS RDS</code> &nbsp;·&nbsp;   <img src="https://icon.vimalverma.in/img?tool=docker&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>Docker</code> &nbsp;·&nbsp;   <img src="https://icon.vimalverma.in/img?tool=git&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>Git</code> &nbsp;·&nbsp;   <img src="https://icon.vimalverma.in/img?tool=github&amp;acol=gold" width="20" height="20" align="absmiddle" alt="" /> <code>GitHub</code> &nbsp;·&nbsp;   <img src="https://skillicons.dev/icons?i=supabase&amp;theme=dark" width="20" height="20" align="absmiddle" alt="" /> <code>Supabase</code> &nbsp;·&nbsp;   <code>SonarQube</code> &nbsp;·&nbsp;   <code>Tree-sitter</code> &nbsp;·&nbsp;   <code>CI/CD</code></td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
