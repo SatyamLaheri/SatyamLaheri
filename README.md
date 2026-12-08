@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/SatyamLaheri"><img src="https://img.shields.io/badge/GitHub-SatyamLaheri-00A5AD?style=for-the-badge&amp;logo=github&amp;labelColor=0a0a0a" alt="GitHub profile" /></a>
-  <a href="#-featured-projects"><img src="https://img.shields.io/badge/Projects-View%20My%20Work-6366F1?style=for-the-badge&amp;labelColor=0a0a0a" alt="Featured projects" /></a>
+  <a href="#-open-source-contributions"><img src="https://img.shields.io/badge/Open%20Source-Contributions-6366F1?style=for-the-badge&amp;labelColor=0a0a0a" alt="Open source contributions" /></a>
   <a href="https://www.linkedin.com/in/satyam-laheri-77409b229/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&amp;labelColor=0a0a0a" alt="Connect on LinkedIn" /></a>
 </p>
 
@@ -39,40 +39,42 @@
 
 ### 💼 Experience Highlights
 
-- **Mphasis · Software Engineer** — Built a local MCP server for code search, using Tree-sitter for symbol extraction and SQLite for persistent indexing.
-- **Mphasis · Software Developer Intern** — Built an AI-powered compliance agent and integrated SonarQube with CI workflows.
-- **Triple I · Software Development Engineer Intern** — Built ETL workflows with AWS RDS and MySQL, developed Next.js components, and integrated OpenAI APIs.
+#### Mphasis
+
+- **Software Engineer** · Oct 2026–present
+  - Built a local MCP server for code search with Tree-sitter symbol extraction and persistent SQLite indexing.
+- **Software Developer Intern** · Feb–May 2026
+  - Built an AI-powered compliance agent and integrated SonarQube into CI workflows.
+
+#### Triple I
+
+- **Software Development Engineer Intern** · Nov 2025–Feb 2026
+  - Built ETL workflows with AWS RDS and MySQL, developed Next.js components, and integrated OpenAI APIs.
 
 ---
 
 
-### 🚀 Featured Projects
+### 🤝 Open Source Contributions
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SatyamLaheri/MCP">🛠️ Code Context MCP Server</a></h3>
-      <p>Indexes local repositories so coding assistants can find symbols and retrieve source through keyword or semantic search.</p>
-      <p><code>Python</code> <code>SQLite</code> <code>FastEmbed</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SatyamLaheri/TeamSync">🤝 TeamSync</a></h3>
-      <p>A collaborative workspace for projects and tasks with role-based permissions and Google sign-in.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Express</code> <code>MongoDB</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SatyamLaheri/StudyMate-AI">📚 StudyMate AI</a></h3>
-      <p>Turns PDFs and YouTube videos into source-grounded Q&amp;A and flashcards.</p>
-      <p><code>Next.js</code> <code>FastAPI</code> <code>LangChain</code> <code>Supabase</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SatyamLaheri?tab=repositories">📂 More on GitHub</a></h3>
-      <p>Browse my public repositories.</p>
-    </td>
-  </tr>
-</table>
+<img src="./open-source.svg" width="100%" alt="Animated contribution branches for Wagtail and Zulip" />
+
+#### [Wagtail](https://github.com/wagtail/wagtail)
+
+`Python` · `Django` · `CMS`
+
+- **API page filters** · [PR #14632](https://github.com/wagtail/wagtail/pull/14632) · ✅ [Merged upstream](https://github.com/wagtail/wagtail/commit/e57ccdbc07a0f124e3b88ad69612bafd4131b4cf)\
+  Updated four v3 API filters to resolve referenced pages independently while preserving visibility and permission checks. Added regression tests and updated the API docs.
+- **Historical form models** · [PR #14610](https://github.com/wagtail/wagtail/pull/14610) · ✅ [Merged upstream](https://github.com/wagtail/wagtail/commit/de19d7c21c978dc798459663a4c36fe672dceca6)\
+  Deferred landing-page template lookup so Django migrations can instantiate historical form-page models.
+- **Scheduled publishing logs** · [PR #14592](https://github.com/wagtail/wagtail/pull/14592) · 🟢 **Open**\
+  Proposed reporting published and expired page counts in scheduled-job logs.
+
+#### [Zulip](https://github.com/zulip/zulip)
+
+`Python` · `TypeScript` · `Notifications`
+
+- **Mandatory channel emails** · [PR #40046](https://github.com/zulip/zulip/pull/40046) · 🟢 **Open**\
+  Proposed administrator-controlled email notifications with server-side enforcement, a disabled opt-out in the UI, and test coverage.
 
 ---
 
@@ -103,41 +105,6 @@
     </tr>
   </tbody>
 </table>
-
----
-
-### 🤝 Open Source Contributions
-
-<img src="./open-source.svg" width="100%" alt="Open-source contributions to Wagtail and Zulip" />
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/wagtail/wagtail">Wagtail</a></h4>
-      <p><code>Python</code> <code>Django</code> <code>CMS</code></p>
-      <ul>
-        <li><b>API page filters</b> — Updated four v3 filters to resolve referenced pages independently while preserving visibility and permission checks. Added tests and updated the API docs.<br /><a href="https://github.com/wagtail/wagtail/pull/14632">PR #14632</a> · <a href="https://github.com/wagtail/wagtail/commit/e57ccdbc07a0f124e3b88ad69612bafd4131b4cf">Merged upstream</a></li>
-        <li><b>Historical form models</b> — Deferred template lookup so Django migrations can instantiate historical form-page models.<br /><a href="https://github.com/wagtail/wagtail/pull/14610">PR #14610</a> · <a href="https://github.com/wagtail/wagtail/commit/de19d7c21c978dc798459663a4c36fe672dceca6">Merged upstream</a></li>
-        <li><b>Scheduled publishing</b> — Proposed reporting published and expired page counts in scheduled-job logs.<br /><a href="https://github.com/wagtail/wagtail/pull/14592">PR #14592</a> · <b>Open</b></li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/zulip/zulip">Zulip</a></h4>
-      <p><code>Python</code> <code>TypeScript</code> <code>Notifications</code></p>
-      <ul>
-        <li><b>Mandatory channel emails</b> — Proposed administrator-controlled email notifications with server-side enforcement, a disabled opt-out in the UI, and test coverage.<br /><a href="https://github.com/zulip/zulip/pull/40046">PR #40046</a> · <b>Open</b></li>
-      </ul>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🏆 Achievements
-
-- Solved 500+ data structures and algorithms problems.
-- EngQuest 2.0 overall winner, placing first among more than 30 teams.
-- Delhi Summit chapter winner at a startup and business summit organized by E-Cell, IIT Bombay.
 
 ---
 
