@@ -1,19 +1,34 @@
-# Satyam Laheri
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vimalverma558/vimalverma558/v2/img/hello.gif" width="100%" alt="Hello" />
+  <br /><br />
+  <samp>
+    Hi <img src="https://raw.githubusercontent.com/vimalverma558/vimalverma558/v2/img/Hi.gif" width="20" alt="wave" /> I'm Satyam Laheri, a software engineer at Mphasis. I'm interested in backend engineering, full-stack development, and AI/ML, and I contribute to <a href="https://github.com/wagtail/wagtail">Wagtail</a> and <a href="https://github.com/zulip/zulip">Zulip</a>. I earned my B.Tech in Electronics and Communication Engineering from JNU.
+  </samp>
+</p>
 
-I'm a software engineer at Mphasis with a B.Tech in Electronics and Communication Engineering from Jawaharlal Nehru University (JNU).
+<img align="right" width="375" alt="Animated dinosaur" src="https://raw.githubusercontent.com/vimalverma558/vimalverma558/v2/img/dino.gif" />
 
-## Current Work
+## :pencil2: My Work :trophy:
 
-My engineering interests include backend APIs, full-stack development, and AI/ML applications. My open-source contributions focus on CMS behavior and collaboration tools.
+- [Code Context MCP Server](https://github.com/SatyamLaheri/MCP)
+- [TeamSync](https://github.com/SatyamLaheri/TeamSync)
+- [StudyMate AI](https://github.com/SatyamLaheri/StudyMate-AI)
 
-## Technical Skills
+<sub>Animations by <a href="https://github.com/vimalverma558">vimalverma558</a>.</sub>
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, TypeScript, SQL |
-| Frameworks and runtimes | Django, FastAPI, Node.js, Express, React, Next.js |
-| Databases | PostgreSQL, MongoDB, SQLite |
-| Tools and libraries | Git, GitHub, Supabase, LangChain, FastEmbed, Model Context Protocol (MCP) |
+<br clear="all" />
+
+<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,javascript,typescript,python&amp;theme=dark" alt="C++, JavaScript, TypeScript, Python" /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,react,nextjs,django,fastapi&amp;theme=dark" alt="Node.js, Express, React, Next.js, Django, FastAPI" /><br />
+  <img src="https://skillicons.dev/icons?i=git,github,mongodb,postgres,sqlite,supabase&amp;theme=dark" alt="Git, GitHub, MongoDB, PostgreSQL, SQLite, Supabase" />
+</div>
+
+**MERN stack** · MongoDB, Express, React, Node.js
+
+**Also use** · SQL, LangChain, FastEmbed, Model Context Protocol (MCP)
 
 ## Open Source Contributions
 
