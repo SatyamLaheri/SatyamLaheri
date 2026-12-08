@@ -34,40 +34,19 @@ Jawaharlal Nehru University · B.Tech in Electronics and Communication Engineeri
 
 #### Merged upstream
 
-- **API page filters** · [Wagtail #14632](https://github.com/wagtail/wagtail/pull/14632) · ✅ [Merged upstream](https://github.com/wagtail/wagtail/commit/e57ccdbc07a0f124e3b88ad69612bafd4131b4cf)\
-  Updated four v3 API filters to resolve referenced pages independently while preserving visibility and permission checks. Added regression tests and updated the API docs.
-- **Historical form models** · [Wagtail #14610](https://github.com/wagtail/wagtail/pull/14610) · ✅ [Merged upstream](https://github.com/wagtail/wagtail/commit/de19d7c21c978dc798459663a4c36fe672dceca6)\
-  Deferred landing-page template lookup so Django migrations can instantiate historical form-page models.
+- [Wagtail #14632 · Fix v3 API page filters](https://github.com/wagtail/wagtail/pull/14632)
+- [Wagtail #14610 · Fix historical form models in Django migrations](https://github.com/wagtail/wagtail/pull/14610)
 
 #### Open pull requests
 
-- **Scheduled publishing logs** · [Wagtail #14592](https://github.com/wagtail/wagtail/pull/14592) · 🟢 **Open**\
-  Proposed reporting published and expired page counts in scheduled-job logs.
-
-- **Mandatory channel emails** · [Zulip #40046](https://github.com/zulip/zulip/pull/40046) · 🟢 **Open**\
-  Proposed administrator-controlled email notifications with server-side enforcement, a disabled opt-out in the UI, and test coverage.
+- [Wagtail #14592 · Add scheduled publishing logs](https://github.com/wagtail/wagtail/pull/14592)
+- [Zulip #40046 · Add mandatory channel email notifications](https://github.com/zulip/zulip/pull/40046)
 
 ---
 
 ### 💼 Experience Highlights
 
-#### 🟢 Mphasis · Software Engineer
-
-`Oct 2026–present` · `MCP` · `Tree-sitter` · `SQLite`
-
-> **30% lower token usage** for repository context retrieval. Built [Code Context MCP Server](https://github.com/SatyamLaheri/MCP), a local tool that lets coding assistants find relevant symbols and follow cross-file relationships through a persistent SQLite index.
-
-#### 🔵 Mphasis · Software Developer Intern
-
-`Feb–May 2026` · `AI agents` · `SonarQube` · `CI`
-
-> **20+ repositories monitored** through an AI-powered compliance agent. Integrated SonarQube into CI and automated checks that flagged 100+ policy and code-quality violations per week.
-
-#### 🟣 Triple I · Software Development Engineer Intern
-
-`Nov 2025–Feb 2026` · `AWS RDS` · `MySQL` · `Next.js`
-
-> **50K+ records processed daily** through ETL workflows built on AWS RDS and MySQL. Developed Next.js components and integrated OpenAI APIs into application features.
+<img src="./experience.svg" width="100%" alt="Mphasis Software Engineer, Oct 2026–present: built Code Context MCP Server. Mphasis Software Developer Intern, Feb–May 2026: automated compliance checks across 20+ repositories. Triple I Software Development Engineer Intern, Nov 2025–Feb 2026: built ETL workflows processing 50K+ records daily." />
 
 ---
 

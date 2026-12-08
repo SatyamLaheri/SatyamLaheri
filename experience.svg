@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="278" viewBox="0 0 880 278" role="img" aria-labelledby="title desc">
+  <title id="title">Experience Highlights</title>
+  <desc id="desc">Three roles in reverse chronological order, from Software Engineer at Mphasis to Software Development Engineer Intern at Triple I.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10182b"/><stop offset="1" stop-color="#172538"/></linearGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { .timeline-motion { display: none; } }</style>
+  <rect x="1" y="1" width="878" height="276" rx="16" fill="url(#bg)" stroke="#34485e"/>
+  <path d="M45 48 V218" fill="none" stroke="#526c86" stroke-width="2"/>
+  <g stroke-width="1">
+    <rect x="63" y="23" width="793" height="60" rx="10" fill="#142a2d" stroke="#31514e"/>
+    <rect x="63" y="108" width="793" height="60" rx="10" fill="#172b40" stroke="#344d66"/>
+    <rect x="63" y="193" width="793" height="60" rx="10" fill="#25283f" stroke="#484466"/>
+  </g>
+  <g class="timeline-motion" fill="none">
+    <path d="M45 48 V218" stroke="#78e6bb" stroke-width="3" stroke-linecap="round" stroke-dasharray="20 190" stroke-dashoffset="20" opacity="0">
+      <animate attributeName="stroke-dashoffset" values="20;20;-88;-190;-190" keyTimes="0;.06;.24;.42;1" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.06;.1;.38;.44;1" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <rect x="63" y="23" width="793" height="60" rx="10" stroke="#a0f8d4" opacity="0">
+      <animate attributeName="opacity" values="0;0;.65;0;0" keyTimes="0;.06;.13;.22;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="63" y="108" width="793" height="60" rx="10" stroke="#a9d9ff" opacity="0">
+      <animate attributeName="opacity" values="0;0;.65;0;0" keyTimes="0;.21;.28;.37;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="63" y="193" width="793" height="60" rx="10" stroke="#dfd1ff" opacity="0">
+      <animate attributeName="opacity" values="0;0;.65;0;0" keyTimes="0;.38;.45;.56;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <g font-family="system-ui, sans-serif">
+    <g>
+      <circle cx="45" cy="48" r="8" fill="#a0f8d4"/>
+      <text x="72" y="46" fill="#a0f8d4" font-size="20" font-weight="700">Mphasis</text>
+      <text x="184" y="46" fill="#eef5fc" font-size="17" font-weight="600">Software Engineer</text>
+      <text x="846" y="46" text-anchor="end" fill="#c1d0e1" font-size="15">Oct 2026–present</text>
+      <text x="72" y="72" fill="#c1d0e1" font-size="16">Built Code Context MCP Server for repository search.</text>
+    </g>
+    <g>
+      <circle cx="45" cy="133" r="7" fill="#a9d9ff"/>
+      <text x="72" y="131" fill="#a9d9ff" font-size="20" font-weight="700">Mphasis</text>
+      <text x="184" y="131" fill="#eef5fc" font-size="17" font-weight="600">Software Developer Intern</text>
+      <text x="846" y="131" text-anchor="end" fill="#c1d0e1" font-size="15">Feb–May 2026</text>
+      <text x="72" y="157" fill="#c1d0e1" font-size="16">Automated CI compliance checks across 20+ repositories.</text>
+    </g>
+    <g>
+      <circle cx="45" cy="218" r="7" fill="#dfd1ff"/>
+      <text x="72" y="216" fill="#dfd1ff" font-size="20" font-weight="700">Triple I</text>
+      <text x="184" y="216" fill="#eef5fc" font-size="17" font-weight="600">Software Development Engineer Intern</text>
+      <text x="846" y="216" text-anchor="end" fill="#c1d0e1" font-size="15">Nov 2025–Feb 2026</text>
+      <text x="72" y="242" fill="#c1d0e1" font-size="16">Built ETL workflows processing 50K+ records daily.</text>
+    </g>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="12" font-weight="650" text-anchor="end">
+    <text x="846" y="72" fill="#a0f8d4">MCP · Tree-sitter · SQLite</text>
+    <text x="846" y="157" fill="#a9d9ff">AI agents · SonarQube · CI</text>
+    <text x="846" y="242" fill="#dfd1ff">AWS RDS · MySQL · Next.js</text>
+  </g>
+</svg>
