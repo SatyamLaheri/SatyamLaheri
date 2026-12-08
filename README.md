@@ -6,7 +6,7 @@
 
 <h1>Satyam Laheri</h1>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Geist&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1000&amp;color=00B8C4&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Software+Engineer+at+Mphasis;Backend+Engineering+%26+Full-Stack+Development;Wagtail+%26+Zulip+Contributor" alt="Software Engineer at Mphasis, backend and full-stack development, Wagtail and Zulip contributor" />
+<p>Software engineer at <strong>Mphasis</strong> building AI developer tools and enterprise automation with Python and TypeScript. I work on backend APIs, MCP servers, and full-stack applications, and contribute to open-source projects including Wagtail and Zulip.</p>
 
 <p align="center">
   <a href="https://github.com/SatyamLaheri"><img src="https://img.shields.io/badge/GitHub-SatyamLaheri-00A5AD?style=for-the-badge&amp;logo=github&amp;labelColor=0a0a0a" alt="GitHub profile" /></a>
@@ -20,61 +20,54 @@
 
 ### 👨‍💻 About Me
 
-<table>
-  <tr>
-    <td width="100%" valign="top">
-      <p>I'm <b>Satyam Laheri</b>, a software engineer at <b>Mphasis</b> building AI developer tools and enterprise automation in Python and TypeScript.</p>
-      <ul>
-        <li>💼 <b>Current role</b> · Software Engineer at Mphasis</li>
-        <li>🎓 <b>Education</b> · B.Tech in Electronics and Communication Engineering, Jawaharlal Nehru University</li>
-        <li>⚡ <b>Technical interests</b> · Backend APIs, MERN applications, and AI developer tooling</li>
-        <li>🌱 <b>Open source</b> · Contributor to Wagtail and Zulip</li>
-        <li>🏆 <b>Problem solving</b> · 500+ data structures and algorithms problems solved</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+**🎓 Education**\
+Jawaharlal Nehru University · B.Tech in Electronics and Communication Engineering
+
+**⚙️ Technical Interests**\
+`Backend APIs` · `MERN applications` · `AI developer tooling`
 
 ---
-
-### 💼 Experience Highlights
-
-#### Mphasis
-
-- **Software Engineer** · Oct 2026–present
-  - Built a local MCP server for code search with Tree-sitter symbol extraction and persistent SQLite indexing.
-- **Software Developer Intern** · Feb–May 2026
-  - Built an AI-powered compliance agent and integrated SonarQube into CI workflows.
-
-#### Triple I
-
-- **Software Development Engineer Intern** · Nov 2025–Feb 2026
-  - Built ETL workflows with AWS RDS and MySQL, developed Next.js components, and integrated OpenAI APIs.
-
----
-
 
 ### 🤝 Open Source Contributions
 
 <img src="./open-source.svg" width="100%" alt="Animated contribution branches for Wagtail and Zulip" />
 
-#### [Wagtail](https://github.com/wagtail/wagtail)
+#### Merged upstream
 
-`Python` · `Django` · `CMS`
-
-- **API page filters** · [PR #14632](https://github.com/wagtail/wagtail/pull/14632) · ✅ [Merged upstream](https://github.com/wagtail/wagtail/commit/e57ccdbc07a0f124e3b88ad69612bafd4131b4cf)\
+- **API page filters** · [Wagtail #14632](https://github.com/wagtail/wagtail/pull/14632) · ✅ [Merged upstream](https://github.com/wagtail/wagtail/commit/e57ccdbc07a0f124e3b88ad69612bafd4131b4cf)\
   Updated four v3 API filters to resolve referenced pages independently while preserving visibility and permission checks. Added regression tests and updated the API docs.
-- **Historical form models** · [PR #14610](https://github.com/wagtail/wagtail/pull/14610) · ✅ [Merged upstream](https://github.com/wagtail/wagtail/commit/de19d7c21c978dc798459663a4c36fe672dceca6)\
+- **Historical form models** · [Wagtail #14610](https://github.com/wagtail/wagtail/pull/14610) · ✅ [Merged upstream](https://github.com/wagtail/wagtail/commit/de19d7c21c978dc798459663a4c36fe672dceca6)\
   Deferred landing-page template lookup so Django migrations can instantiate historical form-page models.
-- **Scheduled publishing logs** · [PR #14592](https://github.com/wagtail/wagtail/pull/14592) · 🟢 **Open**\
+
+#### Open pull requests
+
+- **Scheduled publishing logs** · [Wagtail #14592](https://github.com/wagtail/wagtail/pull/14592) · 🟢 **Open**\
   Proposed reporting published and expired page counts in scheduled-job logs.
 
-#### [Zulip](https://github.com/zulip/zulip)
-
-`Python` · `TypeScript` · `Notifications`
-
-- **Mandatory channel emails** · [PR #40046](https://github.com/zulip/zulip/pull/40046) · 🟢 **Open**\
+- **Mandatory channel emails** · [Zulip #40046](https://github.com/zulip/zulip/pull/40046) · 🟢 **Open**\
   Proposed administrator-controlled email notifications with server-side enforcement, a disabled opt-out in the UI, and test coverage.
+
+---
+
+### 💼 Experience Highlights
+
+#### 🟢 Mphasis · Software Engineer
+
+`Oct 2026–present` · `MCP` · `Tree-sitter` · `SQLite`
+
+> **30% lower token usage** for repository context retrieval. Built [Code Context MCP Server](https://github.com/SatyamLaheri/MCP), a local tool that lets coding assistants find relevant symbols and follow cross-file relationships through a persistent SQLite index.
+
+#### 🔵 Mphasis · Software Developer Intern
+
+`Feb–May 2026` · `AI agents` · `SonarQube` · `CI`
+
+> **20+ repositories monitored** through an AI-powered compliance agent. Integrated SonarQube into CI and automated checks that flagged 100+ policy and code-quality violations per week.
+
+#### 🟣 Triple I · Software Development Engineer Intern
+
+`Nov 2025–Feb 2026` · `AWS RDS` · `MySQL` · `Next.js`
+
+> **50K+ records processed daily** through ETL workflows built on AWS RDS and MySQL. Developed Next.js components and integrated OpenAI APIs into application features.
 
 ---
 
@@ -108,7 +101,6 @@
 
 ---
 
-
 ### 📊 GitHub Activity &amp; Metrics
 
 <div align="center">
@@ -129,5 +121,3 @@
   &nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/satyam-laheri-77409b229/"><img src="https://skillicons.dev/icons?i=linkedin&amp;theme=dark" width="38" alt="LinkedIn" /></a>
 </div>
-
-<sub>Layout and robot mascot inspired by <a href="https://vimalverma.in">Vimal Verma</a>.</sub>
