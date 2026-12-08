@@ -111,16 +111,28 @@
 
 ### 🤝 Open Source Contributions
 
-#### Wagtail
+<img src="./open-source.svg" width="100%" alt="Open-source contributions to Wagtail and Zulip" />
 
-- Deferred landing-page template lookup so Django migrations can instantiate historical form-page models. [Wagtail #14610](https://github.com/wagtail/wagtail/pull/14610) · [Merged as de19d7c](https://github.com/wagtail/wagtail/commit/de19d7c21c978dc798459663a4c36fe672dceca6)
-- Updated four v3 API filters to resolve referenced pages independently while preserving visibility and permission checks on the returned pages. Added tests and updated the API docs. [Wagtail #14632](https://github.com/wagtail/wagtail/pull/14632) · [Merged as e57ccdb](https://github.com/wagtail/wagtail/commit/e57ccdbc07a0f124e3b88ad69612bafd4131b4cf)
-
-- Proposed adding a completion summary to Wagtail's publish_scheduled command so scheduled-job logs report how many pages were published or expired. [wagtail/wagtail#14592 · Open](https://github.com/wagtail/wagtail/pull/14592)
-
-#### Zulip
-
-- Proposed administrator-controlled email notifications for individual channels, with server-side enforcement, a disabled opt-out in the UI, and test coverage. [zulip/zulip#40046 · Open](https://github.com/zulip/zulip/pull/40046)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/wagtail/wagtail">Wagtail</a></h4>
+      <p><code>Python</code> <code>Django</code> <code>CMS</code></p>
+      <ul>
+        <li><b>API page filters</b> — Updated four v3 filters to resolve referenced pages independently while preserving visibility and permission checks. Added tests and updated the API docs.<br /><a href="https://github.com/wagtail/wagtail/pull/14632">PR #14632</a> · <a href="https://github.com/wagtail/wagtail/commit/e57ccdbc07a0f124e3b88ad69612bafd4131b4cf">Merged upstream</a></li>
+        <li><b>Historical form models</b> — Deferred template lookup so Django migrations can instantiate historical form-page models.<br /><a href="https://github.com/wagtail/wagtail/pull/14610">PR #14610</a> · <a href="https://github.com/wagtail/wagtail/commit/de19d7c21c978dc798459663a4c36fe672dceca6">Merged upstream</a></li>
+        <li><b>Scheduled publishing</b> — Proposed reporting published and expired page counts in scheduled-job logs.<br /><a href="https://github.com/wagtail/wagtail/pull/14592">PR #14592</a> · <b>Open</b></li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/zulip/zulip">Zulip</a></h4>
+      <p><code>Python</code> <code>TypeScript</code> <code>Notifications</code></p>
+      <ul>
+        <li><b>Mandatory channel emails</b> — Proposed administrator-controlled email notifications with server-side enforcement, a disabled opt-out in the UI, and test coverage.<br /><a href="https://github.com/zulip/zulip/pull/40046">PR #40046</a> · <b>Open</b></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 

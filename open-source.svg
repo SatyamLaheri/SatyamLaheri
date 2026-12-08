@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="100" viewBox="0 0 880 100" role="img" aria-labelledby="title">
+  <title id="title">Wagtail and Zulip contribution branches</title>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#10182b"/><stop offset="1" stop-color="#172538"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="878" height="98" rx="16" fill="url(#bg)" stroke="#34485e"/>
+  <g fill="none" stroke-width="2">
+    <path d="M56 50 H194 C229 50 217 29 252 29 H672" stroke="#4f889a"/>
+    <path d="M56 50 H194 C229 50 217 71 252 71 H672" stroke="#756fa9"/>
+    <path d="M56 50 H194 C229 50 217 29 252 29 H672" stroke="#63e6dc" stroke-dasharray="30 650" stroke-dashoffset="30">
+      <animate attributeName="stroke-dashoffset" values="30;-640" dur="2.2s" repeatCount="2"/>
+    </path>
+    <path d="M56 50 H194 C229 50 217 71 252 71 H672" stroke="#c1a8ff" stroke-dasharray="30 650" stroke-dashoffset="30">
+      <animate attributeName="stroke-dashoffset" values="30;-640" begin=".22s" dur="2.2s" repeatCount="2"/>
+    </path>
+  </g>
+  <circle cx="56" cy="50" r="8" fill="#e1f4ff"/>
+  <circle cx="672" cy="29" r="5" fill="#63e6dc"/>
+  <circle cx="672" cy="71" r="5" fill="#c1a8ff"/>
+  <g font-family="system-ui, sans-serif" font-size="19" font-weight="650">
+    <text x="695" y="36" fill="#a4f5eb">Wagtail</text>
+    <text x="695" y="78" fill="#dfd1ff">Zulip</text>
+  </g>
+</svg>
